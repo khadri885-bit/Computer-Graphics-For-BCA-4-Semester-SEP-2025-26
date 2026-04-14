@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1776154504 source:c:\users\win\documents\demo\pgm1.c
+	<GL/Glut.h>
+	<windows.h>
+
+1776154790 source:c:\users\win\documents\demo\pgm2.c
+	<GL/glut.h>
+	<windows.h>
+
+1776156135 source:c:\users\win\documents\demo\pgm3.c
+	<GL/glut.h>
+
